@@ -2,6 +2,7 @@
 
 This project implements an intelligent multi-agent system using [CrewAI](https://crewai.com) to automate the process of finding jobs, analyzing requirements, assessing candidate fit, and generating tailored cover letters.
 
+![Project overview](project_overview.png)
 ## 🚀 Features
 
 - **Job Scraping**: Automatically searches for and scrapes job listings based on user queries.
@@ -30,15 +31,6 @@ This project implements an intelligent multi-agent system using [CrewAI](https:/
     ```
 
 3.  **Set up environment variables:**
-    - Copy `.env.example` to `.env`:
-      ```bash
-      cp .env.example .env
-      ```
-    - Open `.env` and add your API keys:
-      ```env
-      OPENAI_API_KEY=your_openai_api_key_here
-      SERPER_API_KEY=your_serper_api_key_here
-      ```
 
 ## 🏃 Usage
 
