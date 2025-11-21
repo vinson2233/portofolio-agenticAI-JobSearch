@@ -1,0 +1,7 @@
+crewai
+langchain
+duckduckgo-search
+python-dotenv
+pydantic
+crewai[tools]
+pypdf
